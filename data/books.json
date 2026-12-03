@@ -1,0 +1,139 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "ISBN": "9780061120084",
+      "genre": "Fiction",
+      "copiesAvailable": 3,
+      "issued": false
+    },
+    {
+      "id": 2,
+      "title": "1984",
+      "author": "George Orwell",
+      "ISBN": "9780451524935",
+      "genre": "Science Fiction",
+      "copiesAvailable": 2,
+      "issued": true
+    },
+    {
+      "id": 3,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "ISBN": "9780743273565",
+      "genre": "Classic",
+      "copiesAvailable": 4,
+      "issued": false
+    },
+    {
+      "id": 4,
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "ISBN": "9780141439518",
+      "genre": "Romance",
+      "copiesAvailable": 2,
+      "issued": false
+    },
+    {
+      "id": 5,
+      "title": "To the Lighthouse",
+      "author": "Virginia Woolf",
+      "ISBN": "9780156030471",
+      "genre": "Modernist",
+      "copiesAvailable": 1,
+      "issued": false
+    },
+    {
+      "id": 6,
+      "title": "Moby-Dick",
+      "author": "Herman Melville",
+      "ISBN": "9781853260087",
+      "genre": "Adventure",
+      "copiesAvailable": 3,
+      "issued": false
+    },
+    {
+      "id": 7,
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "ISBN": "9780316769488",
+      "genre": "Coming-of-age",
+      "copiesAvailable": 2,
+      "issued": false
+    },
+    {
+      "id": 8,
+      "title": "Brave New World",
+      "author": "Aldous Huxley",
+      "ISBN": "9780060850524",
+      "genre": "Dystopian",
+      "copiesAvailable": 1,
+      "issued": true
+    },
+    {
+      "id": 9,
+      "title": "Jane Eyre",
+      "author": "Charlotte Bronte",
+      "ISBN": "9780141441146",
+      "genre": "Gothic",
+      "copiesAvailable": 3,
+      "issued": false
+    },
+    {
+      "id": 10,
+      "title": "The Lord of the Rings",
+      "author": "J.R.R. Tolkien",
+      "ISBN": "9780544003415",
+      "genre": "Fantasy",
+      "copiesAvailable": 2,
+      "issued": true
+    },
+    {
+      "id": 11,
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "ISBN": "9780261103283",
+      "genre": "Adventure",
+      "copiesAvailable": 4,
+      "issued": false
+    },
+    {
+      "id": 12,
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "ISBN": "9780590353427",
+      "genre": "Fantasy",
+      "copiesAvailable": 5,
+      "issued": false
+    },
+    {
+      "id": 13,
+      "title": "The Chronicles of Narnia",
+      "author": "C.S. Lewis",
+      "ISBN": "9780064404990",
+      "genre": "Fantasy",
+      "copiesAvailable": 3,
+      "issued": false
+    },
+    {
+      "id": 14,
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "author": "Douglas Adams",
+      "ISBN": "9780345391803",
+      "genre": "Science Fiction",
+      "copiesAvailable": 2,
+      "issued": false
+    },
+    {
+      "id": 15,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "ISBN": "9780062315007",
+      "genre": "Philosophical",
+      "copiesAvailable": 3,
+      "issued": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "librarymanagmentsystem",
+  "version": "1.0.0",
+  "description": "This is a libary Managment API backend for the mangment of users and the books",
+  "homepage": "https://github.com/abhijadhavin/LibraryManagmentSystem#readme",
+  "bugs": {
+    "url": "https://github.com/abhijadhavin/LibraryManagmentSystem/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhijadhavin/LibraryManagmentSystem.git"
+  },
+  "license": "ISC",
+  "author": "Abhijeet Jadhav",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

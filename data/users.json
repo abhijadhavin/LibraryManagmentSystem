@@ -1,0 +1,81 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "phone": "+91-9876543210",
+      "subscription": {
+        "type": "Basic",
+        "startDate": "2026-01-01",
+        "validTill": "2026-04-01",
+        "renewalDate": "2026-03-25",
+        "fine": 0
+      },
+      "issuedBooks": []
+    },
+    {
+      "id": 2,
+      "name": "Priya Patel",
+      "email": "priya.patel@example.com",
+      "phone": "+91-9876543211",
+      "subscription": {
+        "type": "Standard",
+        "startDate": "2026-02-15",
+        "validTill": "2026-08-15",
+        "renewalDate": "2026-08-01",
+        "fine": 100
+      },
+      "issuedBooks": [
+        "9780061120084"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Rohan Mehta",
+      "email": "rohan.mehta@example.com",
+      "phone": "+91-9876543212",
+      "subscription": {
+        "type": "Premium",
+        "startDate": "2026-03-01",
+        "validTill": "2027-03-01",
+        "renewalDate": "2027-02-15",
+        "fine": 0
+      },
+      "issuedBooks": [
+        "9780451524935",
+        "9780544003415"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Sneha Kulkarni",
+      "email": "sneha.kulkarni@example.com",
+      "phone": "+91-9876543213",
+      "subscription": {
+        "type": "Basic",
+        "startDate": "2025-11-10",
+        "validTill": "2026-02-10",
+        "renewalDate": "2026-02-01",
+        "fine": 200
+      },
+      "issuedBooks": [
+        "9780060850524"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Vikram Singh",
+      "email": "vikram.singh@example.com",
+      "phone": "+91-9876543214",
+      "subscription": {
+        "type": "Standard",
+        "startDate": "2026-01-20",
+        "validTill": "2026-07-20",
+        "renewalDate": "2026-07-10",
+        "fine": 0
+      },
+      "issuedBooks": []
+    }
+  ]
+}
