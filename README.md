@@ -47,6 +47,11 @@
 
     npm init
     npm i express
+
     npm i nodemon --save-dev
 
-    npm run dev
+    npm run dev --- to start the application
+
+    To restore node_modules and package-lock-json ---> npm i/npm install
+
+
