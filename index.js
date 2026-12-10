@@ -1,10 +1,11 @@
 import express from 'express'
+import dotenv from "dotenv"
 //import data from "./data/users.json" with { type: "json" };
 
+dotenv.config();
+import DbConnection from "./databaseConnection.js"
 import userRouter from "./routes/users.js";
 import bookRouter from "./routes/books.js";
-
-
 
 
 
@@ -13,6 +14,8 @@ const app = express();
 
 
 app.use(express.json());
+
+DbConnection();
 
 app.get("/", (req, res) => {
     res.status(200).send("Hello Wolrd")

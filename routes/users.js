@@ -1,7 +1,11 @@
 import express from "express";
 import data from "../data/users.json" with { type: "json" };
 
+import { getAllUsers, getUserById, createUser, updateUser, deleteUser } from "../controllers/user-controller.js";
+
 const { users } = data;
+
+
 
 const router = express.Router(); 
 
@@ -12,12 +16,7 @@ const router = express.Router();
  * Access: Public  
  */
 
-router.get("/", (req, res) => {
-    res.status(200).json({
-        success: true,
-        data:users
-    })
-})
+router.get("/", getAllUsers)
 
 /**
  * Route: /:id
@@ -27,25 +26,7 @@ router.get("/", (req, res) => {
  * Paramters: id * 
  */
 
-router.get("/:id", (req, res) => {
-    
-    const {id} = req.params;
-    
-
-    const user =  users.find((each) => each.id == id )
-
-    if(!user) {
-        return res.status(404).json({
-            success:false,
-            message: "User not found "
-        })
-    }
-
-    res.status(200).json({
-        success: true,
-        data:user
-    })
-})
+router.get("/:id", getUserById)
 
 /**
  * Route: /
@@ -55,39 +36,7 @@ router.get("/:id", (req, res) => {
  * Paramters: 
  */
 
-router.post("/", (req, res) => {  
-    const {id, name, email, phone, subscription, issuedBooks } = req.body;
-
-    if(!id || !name ||  !email || !phone || !subscription || !issuedBooks) {
-        return res.status(400).json({
-            success: false, 
-            message: "Please provide all the required fields"
-        })
-    }
-
-    const user =  users.find((each) => each.id == id )
-
-    if(user) {
-        return res.status(404).json({
-            success:false,
-            message: `User already extis with id ${id}`
-        })
-    }    
-
-    users.push({
-        "id": id,
-        "name": name,
-        "email": email,
-        "phone": phone,
-        "subscription": subscription,
-        "issuedBooks": issuedBooks
-    } )
-
-    res.status(201).json({
-        success:true,
-        message: `User added successfully`
-    })
-})
+router.post("/",  createUser)
 
 /**
  * Route: /:id
@@ -97,36 +46,7 @@ router.post("/", (req, res) => {
  * Paramters: ID
  */
 
-router.put("/:id", (req, res) => {
-    const {id} = req.params;
-    
-    const data = req.body;
-    
-    const user =  users.find((each) => each.id == id )
-
-    if(!user) {
-        return res.status(404).json({
-            success:false,
-            message: `User not extis with id ${id}`
-        })
-    } 
-
-    const updateUser = users.map((each) => {
-        if(each.id == id) {
-            return {
-                ...each,
-                ...data,
-            }
-        }
-        return each
-    })
-
-    res.status(201).json({
-        success:true,
-        user: updateUser,
-        message: `User update successfully`
-    })
-})
+router.put("/:id", updateUser)
 
 /**
  * Route: /:id
@@ -136,25 +56,6 @@ router.put("/:id", (req, res) => {
  * Paramters: ID
  */
 
-router.delete("/:id", (req, res) => {
-     const {id} = req.params;
-
-    const user =  users.find((each) => each.id == id )
-
-    if(!user) {
-        return res.status(404).json({
-            success:false,
-            message: `User not extis with id ${id}`
-        })
-    } 
-
-    const deleteUser = users.filter((each) => each.id != id)
-  
-     res.status(200).json({
-        success:true,        
-        users: deleteUser,
-        message: `User Delete successfully`
-    })
-})
+router.delete("/:id",  deleteUser)
 
 export default router;
